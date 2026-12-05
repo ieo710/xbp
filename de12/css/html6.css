@@ -1,0 +1,129 @@
+
+.top-header h1 {
+    color: #FFFFFF;
+}
+.top-header {
+    background-color: rgb(95, 95, 97);
+    height: 12.5vh;
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+}
+
+.top-header h1 {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+}
+/*調査のテーマ*/
+.purpose {
+    width: 80%;
+    margin: 50px auto;
+}
+
+.purpose h2 {
+    font-size: 28px;
+    border-bottom: 3px solid #D5FF4F;
+    padding-bottom: 10px;
+    color:white;
+}
+
+.purpose p {
+    font-size: 17px;
+    line-height: 1.8;
+    color:gray;
+}
+
+.theme {
+    background-color: #F0F3F7;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 8px;
+ color: #FFFFFF;
+}
+
+.theme h3 {
+    color: #D5FF4F;
+}
+/*分析結果*/
+.graph-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.analysis-box {
+    background-color: #F0F3F7;
+    padding: 20px;
+    flex: 1;
+    min-width: 0;
+    border-radius: 8px;
+}
+
+.analysis-box h3 {
+    color: #D5FF4F;
+}
+
+.analysis-box img {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+}
+
+.analysis-box p {
+    color: #FFFFFF;
+}
+.graph img {
+    width: 50%;
+    height: auto;
+}
+
+.analysis-box > img {
+    width: 100%;
+    height: auto;
+}
+
+body {
+    background-color: #151a18;
+    color: #f5f7f4;
+}
+
+.analysis-box {
+    background-color: #202723;
+    border: 1px solid #343d36;
+}
+/* 文字色の修正 */
+.purpose h2 {
+    color: #FFFFFF;
+}
+
+.purpose p {
+    color: #FFFFFF;
+}
+/* 紹介カードの色 */
+.theme {
+    background-color: #202723;
+    border: 1px solid #343d36;
+}
+
+/* 分析ボックスの色 */
+.analysis-box {
+    background-color: #202723;
+    border: 1px solid #343d36;
+}
+
+/* 文字色 */
+.theme p,
+.analysis-box p {
+    color: #FFFFFF;
+}
+
+.theme h3,
+.analysis-box h3 {
+    color: #f5fcdc;
+}
+
+
+
+
+
