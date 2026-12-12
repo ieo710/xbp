@@ -1,21 +1,389 @@
 <!DOCTYPE html>
-<html lang="jp">
+<html lang="ja">
+
 <head>
     <meta charset="UTF-8">
-    <title>デジタルファブリケーション</title>
+    <title>イエオ</title>
+
     <link rel="stylesheet" href="./css/style.css">
     <link rel="shortcut icon" href="./images/xbp.ico">
+
+    <style>
+        html, body {
+            background-color: #030303;
+            margin: 0;
+            padding: 0;
+            min-height: 100%;
+        }
+    </style>
 </head>
-<h2>身の回りのスケッチ</h2>
 
-<div class="image-row"style="margin-top: 30px;">
-<img src="./images/スケッチ2.jpeg" alt="スケッチ">
-<img src="./images/スケッチ3.jpeg" alt="スケッチ">
+<body>
+    <header class="page-header">
+    <a href="./index.html" class="home-link">
+        ← BACK TO WORKS
+    </a>
+    <span>PORTFOLIO / 2026</span>
+</header>
+
+    <h2>身の回りのスケッチ</h2>
+
+    <div class="image-row" style="margin-top: 30px;">
+        <img src="./images/スケッチ2.jpeg" alt="スケッチ">
+        <img src="./images/スケッチ3.jpeg" alt="スケッチ">
+    </div>
+
+    <h2>分析</h2>
+
+    <div class="image-row" style="margin-top: 30px;">
+        <img src="./images/others.png" alt="スケッチ">
+        <img src="./images/others1.png" alt="スケッチ">
+        <img src="./images/others2.png" alt="スケッチ">
+    </div>
+
+ <style>
+
+html, body {
+    background-color: #030B20;
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    color: #F4FAFF;
+}
+
+.program {
+    background-color: #030B20;
+    color: white;
+    width: 100%;
+    min-height: 0;
+    box-sizing: border-box;
+    padding: 30px 20px 80px;
+    margin-top: 0;
+}
+
+.program h2 {
+    font-size: 40px;
+    font-weight: normal;
+    margin-bottom: 50px;
+}
+
+.program-items {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+.program-items img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.program-items p {
+    font-size: 24px;
+}
+
+.white-box {
+    background-color: #102B64;
+    color: #F4FAFF;
+    width: 85%;
+    margin: 40px auto;
+    padding: 45px;
+    border-radius: 16px;
+    border: 1px solid #2867C7;
+
+    display: flex;
+    flex-direction: column; /* 縦一列にする */
+    align-items: center;
+    gap: 20px;
+
+    box-sizing: border-box;
+}
+
+.white-box img {
+    width: 80%; /* 画像を少し大きくする */
+    height: auto;
+    max-height: 480px;
+    object-fit: contain;
+    display: block;
+}
+
+.white-box p {
+    width: 80%;
+    font-size: 17px;
+    line-height: 2;
+    color: #E0EEFF;
+}
+
+.intro {
+    position: relative;
+    left: 400px;
+    top: -10px;
+    margin: 10px 0 0;
+    color: #FFFFFF;
+    text-align: left;
+}
+
+.intro h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+.intro p {
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.intro span {
+    display: inline-block;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 2px solid #39A9FF;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 45px;
+    color: #FFFFFF;
+    background-color: #071B46;
+    padding: 35px 20px;
+    margin: 10px 0 0;
+    border-top: 1px solid #2867C7;
+    border-bottom: 4px solid #39A9FF;
+    letter-spacing: 8px;
+}
+
+/* 制作物全体 */
+.box-content {
+    width: 85%;
+    margin: 40px auto;
+    padding: 45px;
+    background-color: #102B64;
+    border: 1px solid #2867C7;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+
+/* 画像を2列にする */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+/* 画像の大きさ */
+.image-grid img {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+    display: block;
+}
+
+/* 見出し */
+.box-content h2 {
+    font-size: 25px;
+    color: #FFFFFF;
+    border-left: 5px solid #39A9FF;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+/* 説明文 */
+.box-content p {
+    font-size: 17px;
+    line-height: 2;
+    color: #E0EEFF;
+    margin: 0;
+}
+
+.sketch-box {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.sketch-title {
+    align-self: flex-start;
+    font-size: 26px;
+    color: white;
+    margin: 0 0 30px 0;
+    padding-left: 15px;
+    border-left: 5px solid #39A9FF;
+    letter-spacing: 3px;
+}
+
+.sketch-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.sketch-images img {
+    width: 42%;
+    max-height: 480px;
+    object-fit: contain;
+}
+
+/* ページ全体の見出し・リンク */
+h2 {
+    color: #FFFFFF;
+}
+
+a {
+    color: #8BD9FF;
+}
+
+a:hover {
+    color: #FFFFFF;
+}
+
+/* ヘッダー */
+.page-header {
+    background-color: #071B46;
+    color: #FFFFFF;
+}
+html, body, .program {
+    background-color: #071B46 !important;
+}
+
+.program {
+    background-color: #071B46 !important;
+}
+</style>
+</head>
+
+<body>        
+ 
+
+
+<h1 class="main-title">テンションぶち上げメガネ</h1>
+
+
+<section class="program">
+
+<div class="white-box">
+    <img src="./images/制作物イメージ.png" alt="KAUZO">
+    <div class="box-content">
+        <h2></h2>
+        <p>私たちの班では忙しそうにしている人が多いという視点をもってディスカッションを行った。<br>
+           様々な人がいた中で私は、「キーホルダーをたくさんつけている人」に焦点を当てた。町中にいたその人は個性を出そうと必死になっているのではないかと考えた。
+           それは、私たちが毎朝着る服を考え、おしゃれをして、個性を出そうとしていることにもつながる。<br>
+           そこで私は、個性を出してあげるのではなく、むしろ個性を出さなくて済むようにするものを作ろうと考えた。
+        </p>
+</div>
 </div>
 
-<h2>分析</h2>
-<div class="image-row"style="margin-top: 30px;">
-<img src="./images/others.png" alt="スケッチ">
-<img src="./images/others1.png" alt="スケッチ">
-<img src="./images/others2.png" alt="スケッチ">
+  <div class="white-box sketch-box">
+
+    <h2 class="sketch-title">SKETCH / スケッチ</h2>
+     <div class="sketch-images">
+    <img src="./images/眼鏡9.jpeg" alt="スケッチ">
+    <img src="./images/眼鏡10.jpeg" alt="スケッチ">
+    </div>
 </div>
+
+<div class="box-content">
+    <h2 class="sketch-title">制作物の画像
+    </h2>
+    <div class="image-grid">
+<img src="./images/眼鏡1.jpeg" alt="メガネ">
+<img src="./images/眼鏡2.jpeg" alt="メガネ">
+<img src="./images/眼鏡3.jpeg" alt="メガネ">
+<img src="./images/眼鏡4.jpeg" alt="メガネ">
+<img src="./images/眼鏡6.jpeg" alt="メガネ">
+<img src="./images/眼鏡7.jpeg" alt="メガネ">
+<img src="./images/眼鏡8.jpeg" alt="メガネ">
+    </div>
+<h2>制作物の説明</h2>
+    <p>
+       周りの人々がみんなおしゃれをしているから、みんなおしゃれをしなければならないという気持ちになる。しかし、周りの人がダサかったらどうだろう。自分自身はジャージやダル着で過ごしても何も気にしなくなる。<br>
+       なので、眼鏡を作りそのフレームの中にダサい人を印刷し、この眼鏡をかけることで常に「ダサい人」が視野の中に入ることになる。そうすれば、私の周りはダサい人しかいないという気持ちになり、
+       個性を出そうとしたり、おしゃれをしようとする気持ちがなくなる。<br>
+       フレームの上部に穴が開いているので、今日の気分に合わせてレンズを付け替えることができる。また、レンズには白の下地を塗らずにプリントしたので、印刷物を通しても向こう側が見え、安全に歩けるようにした。
+</p>
+</div>
+
+<div class="white-box">
+
+    <img src="./images/制作風景1.png" alt="KAUZO">
+    <img src="./images/制作風景2.png" alt="KAUZO">
+    <p>線分で調べたフレームの長さを型取り、それを押し出しで立体化した。
+
+    </p>
+    <img src="./images/制作風景3.png" alt="KAUZO">
+    <p>次はレンズのフレーム部分を型取り、それを立体化させた。そのあとレンズの大きさのスケッチをフレームの中心に置き、押し出して穴をあけた。
+
+    </p>
+    <img src="./images//制作風景4.png" alt="KAUZO">
+    <p>テンプル（眼鏡の横のパーツ）をフレームの横に置き、テンプルがはまるような溝を作った。
+
+    </p>
+    <img src="./images/制作風景5.png" alt="KAUZO">
+    <img src="./images/制作風景6.png" alt="KAUZO">
+    <p>レンズを出し入れできる機構を作るため厚さ4mmの四角計をフレームの上部に置き押し出しで四方に溝を作った。
+
+    </p>
+    <img src="./images/制作風景7.png" alt="KAUZO">
+    <p>テンプルの溝を真向かいにつくらないといけないので、先ほどと同じ要領でテンプルをフレームの横に置き、テンプルがはまるような溝を作った。
+
+        <img src="./images/制作風景8.png" alt="KAUZO">
+    <p>最後に、フレームをつなぐブリッジを作り完成した。
+
+    </p>
+
+    </p>
+    <img src="./images/制作風景.jpeg" alt="KAUZO">
+    <img src="./images/制作風景9.jpeg" alt="KAUZO">
+    <img src="./images/制作風景9.5.jpeg" alt="KAUZO">
+    <p>フレームとテンプルを同時に作成しようとしたため、フィラメント同士がうまくくっついていなかったり、サイズを間違えてしまったり失敗してしまった。
+       レンズの差込口の厚さを3mmに対し3.5mmで作成したが、その厚さでは足りないと分かった。
+    </p>
+     
+    <img src="./images/制作風景10.jpeg" alt="KAUZO">
+    <img src="./images/制作風景11.jpeg" alt="KAUZO">
+    <img src="./images/制作風景12.jpeg" alt="KAUZO">
+    <p>レーザーでプラバンをカットし、uvプリンターで「ダサい人」の画像を印刷した。
+
+    </p>
+     <img src="./images/制作風景13.jpeg" alt="KAUZO">
+    <p>3度目の正直で、厚さを4mmに設定し、うまく作ることに成功した。
+
+    </p>
+</div>
+
+<div class="white-box">
+
+    <div class="box-content">
+<h2>制作を終えて</h2>
+        <p>
+            完成後に、感じた失敗が二つある。一つはテンプルを折りたためる機構がないため、始めから開いた形で接着しないと眼鏡が使えないことだ。<br>
+            二つ目は、レンズに透明感を加えて印刷した結果、眼鏡をはめてもその印刷物が認識しずらいことだ。<br>
+            多々失敗はあったがうまく形にすることができた。特にレンズにフレームがぴったりはまったときに達成感を感じた。
+            失敗をするたびに何度もやり直しを行い、その中で形にすることができたので、やり遂げる実感を得ることができた。
+        </p>
+    </div>
+</div>
+<div>
+<h2>設計データ</h2>
+
+<a href="https://a360.co/4fuMmBJ" download>
+    パブリックデータはこちらhttps://a360.co/4fuMmBJ
+</a>
+</div>
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/M_DVVaV1Ifs"
+allowfullscreen>
+</iframe>
+</section>
+</body>
+</html>
